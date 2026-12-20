@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "bluefile_b3": "b3:f463a6bbb6357d776851a14559492663f9fb1407ee604b42d5cff078d278d2b5",
+  "manifest": {
+    "schema": 1,
+    "name": "bidama-awase",
+    "version": "0.1.0",
+    "needs": {},
+    "when": "anytime",
+    "sources": {
+      "bidama-settei": {
+        "url": "github:pleme-io/bidama-settei",
+        "dir": "bidamas"
+      }
+    },
+    "packages": [
+      "bidamas"
+    ],
+    "runs": {},
+    "tools": [],
+    "checks": {},
+    "apps": {},
+    "catalog": null
+  },
+  "sources": {
+    "bidama-settei": {
+      "url": "github:pleme-io/bidama-settei",
+      "rev": "6620cd785c8cf3cf678690839b6a6b7466def159",
+      "narHash": "sha256-gwQWdg0ECLzzsMt7G60cq488yIdvozeoytKmbguLz2g=",
+      "storePath": "/nix/store/0jfn2iacqf2jb329kzs7bhizsj0kamya-source"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+package("bidama-awase", "0.1.0")
+
+source("bidama-settei", "github:pleme-io/bidama-settei", "bidamas")
+
+packages("bidamas")
