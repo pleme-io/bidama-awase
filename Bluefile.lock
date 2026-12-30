@@ -25,9 +25,9 @@
   "sources": {
     "bidama-settei": {
       "url": "github:pleme-io/bidama-settei",
-      "rev": "6620cd785c8cf3cf678690839b6a6b7466def159",
-      "narHash": "sha256-gwQWdg0ECLzzsMt7G60cq488yIdvozeoytKmbguLz2g=",
-      "storePath": "/nix/store/0jfn2iacqf2jb329kzs7bhizsj0kamya-source"
+      "rev": "d310f60763803b156f1cadf4036d3ace8775b9af",
+      "narHash": "sha256-DSK/8J1ktNyBlQLHwWO4rh/KgQ7r5Rbr5Z493RphbOA=",
+      "storePath": "/nix/store/bw9b65j8r44v1rn7657mfvdsqf5yfdpj-source"
     }
   }
 }
